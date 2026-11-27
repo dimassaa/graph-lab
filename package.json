@@ -1,0 +1,13 @@
+{
+  "name": "graph-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive undirected-graph playground with replayable algorithm traces. No runtime dependencies.",
+  "author": "dimassaa",
+  "scripts": {
+    "test": "node --test test/",
+    "experiment": "node experiments/coloring_gap.js",
+    "serve": "python3 -m http.server 8000"
+  },
+  "license": "MIT"
+}

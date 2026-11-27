@@ -1,0 +1,2 @@
+# Dev-only dependency for test/ui_smoke.py. The app itself has no dependencies.
+selenium>=4.20
